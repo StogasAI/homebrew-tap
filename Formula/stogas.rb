@@ -8,23 +8,23 @@ class Stogas < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.1/stogas-v0.1.0-alpha.1-darwin-arm64.tar.gz"
-      sha256 "3e3521b2b9aa43e1ad0321792c3c175a7ccdd0fea75f9a0c5661d5fafdb84ea0"
+      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.6/stogas-cli-v0.1.0-alpha.6-darwin-arm64.tar.gz"
+      sha256 "c21def8d72a6077b815e3bad3086b61afc9215efbea53aa7ededd2ac006a6169"
     end
     on_intel do
-      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.1/stogas-v0.1.0-alpha.1-darwin-amd64.tar.gz"
-      sha256 "38cd2ef6453dbb0767749f541ff855e9e38fc74f69d641fce9ef7393e4d54291"
+      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.6/stogas-cli-v0.1.0-alpha.6-darwin-amd64.tar.gz"
+      sha256 "e0bcc2d825748f4e4922f56342e664bc82c2cd9111b0796571ccdb1eef734f48"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.1/stogas-v0.1.0-alpha.1-linux-arm64.tar.gz"
-      sha256 "fab2cf2bea5d1f44fe95a59bf7d1b614ba180cbdda7245184c5b8a911b90d643"
+      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.6/stogas-cli-v0.1.0-alpha.6-linux-arm64.tar.gz"
+      sha256 "60ce0b20378dbb160536910d6f3838179918d425eb9448604750e40019304c07"
     end
     on_intel do
-      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.1/stogas-v0.1.0-alpha.1-linux-amd64.tar.gz"
-      sha256 "556779e9769fbc4a0963360d0852697f8276749aa9d7366cf8b6190ed9a76c7b"
+      url "https://github.com/StogasAI/stogas/releases/download/v0.1.0-alpha.6/stogas-cli-v0.1.0-alpha.6-linux-amd64.tar.gz"
+      sha256 "1f1df9cde1e63803bb198b6fe342b61a9322e7fb4f02a072bf49b88ba9720649"
     end
   end
 
